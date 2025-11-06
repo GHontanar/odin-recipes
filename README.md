@@ -1,0 +1,1 @@
+This project is a recipe book of my family recipes and personal ones I have adquired during the years. It is structured around an index page and several pages linked to it: one for each recipe. 
